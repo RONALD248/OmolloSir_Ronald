@@ -1,0 +1,15 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Inclusive Content Hub">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#800000"/>
+      <stop offset="100%" stop-color="#b22222"/>
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="224" height="224" rx="32" fill="url(#g)"/>
+  <g fill="#fff">
+    <circle cx="86" cy="92" r="18"/>
+    <rect x="70" y="116" width="32" height="64" rx="8"/>
+    <path d="M140 88h48a8 8 0 0 1 8 8v72a8 8 0 0 1-8 8h-48a8 8 0 0 1-8-8V96a8 8 0 0 1 8-8zm8 24h32v8h-32v-8zm0 24h32v8h-32v-8zm0 24h24v8h-24v-8z"/>
+  </g>
+</svg>
+

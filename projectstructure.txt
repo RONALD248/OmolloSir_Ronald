@@ -1,0 +1,10 @@
+inclusive-content-hub/
+│
+├── index.html
+├── style.css
+├── script.js
+├── manifest.json
+└── assets/
+    └── icons/
+        ├── icon-192.png
+        └── icon-512.png

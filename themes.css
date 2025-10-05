@@ -1,0 +1,107 @@
+/* ===== DARK THEME ===== */
+[data-theme="dark"] {
+    --primary-color: #a52a2a; /* maroon-ish for dark */
+    --primary-dark: #7a1f1f;
+    --primary-light: #c55c5c;
+    --secondary-color: #b56565;
+    --success-color: #34d399;
+    --warning-color: #fbbf24;
+    --error-color: #f87171;
+    --background-color: #0f172a;
+    --surface-color: #1e293b;
+    --card-color: #334155;
+    --text-primary: #f1f5f9;
+    --text-secondary: #cbd5e1;
+    --text-tertiary: #64748b;
+    --border-color: #475569;
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.4);
+    --bg-accent-1: rgba(165,42,42,0.12);
+    --bg-accent-2: rgba(128,0,0,0.10);
+}
+
+/* ===== HIGH CONTRAST THEME ===== */
+[data-theme="high-contrast"] {
+    --primary-color: #000000;
+    --primary-dark: #000000;
+    --primary-light: #333333;
+    --secondary-color: #000000;
+    --success-color: #006600;
+    --warning-color: #666600;
+    --error-color: #660000;
+    --background-color: #ffffff;
+    --surface-color: #f0f0f0;
+    --card-color: #ffffff;
+    --text-primary: #000000;
+    --text-secondary: #333333;
+    --text-tertiary: #666666;
+    --border-color: #000000;
+    --shadow-sm: 0 0 0 1px #000000;
+    --shadow-md: 0 0 0 2px #000000;
+    --shadow-lg: 0 0 0 3px #000000;
+}
+
+/* ===== DYSLEXIA FRIENDLY THEME ===== */
+[data-theme="dyslexia-friendly"] {
+    --font-family: 'Comic Sans MS', 'OpenDyslexic', sans-serif;
+}
+
+[data-theme="dyslexia-friendly"] * {
+    letter-spacing: 0.05em;
+    line-height: 1.8;
+}
+
+/* Smooth theme transitions */
+body, .main-container, .tool-card, #inputText, select, button {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* ===== Additional Brand Themes ===== */
+[data-theme="maroon"] {
+    --primary-color: #800000;
+    --primary-dark: #5a0000;
+    --primary-light: #b55454;
+    --secondary-color: #b22222;
+    --background-color: #fffaf8;
+    --surface-color: #fff5f2;
+    --card-color: #ffffff;
+    --text-primary: #1a1a1a;
+    --text-secondary: #5c5c5c;
+    --text-tertiary: #8c8c8c;
+    --border-color: #e9d6d6;
+    --bg-accent-1: rgba(128,0,0,0.08);
+    --bg-accent-2: rgba(178,34,34,0.08);
+}
+
+[data-theme="emerald"] {
+    --primary-color: #0f766e;
+    --primary-dark: #115e59;
+    --primary-light: #2dd4bf;
+    --secondary-color: #14b8a6;
+    --background-color: #f7fffd;
+    --surface-color: #ecfffb;
+    --card-color: #ffffff;
+    --text-primary: #0b2e2b;
+    --text-secondary: #406b66;
+    --text-tertiary: #6d8f8b;
+    --border-color: #c9eee8;
+    --bg-accent-1: rgba(13,148,136,0.08);
+    --bg-accent-2: rgba(45,212,191,0.08);
+}
+
+[data-theme="royal"] {
+    --primary-color: #3a0ca3;
+    --primary-dark: #2a0876;
+    --primary-light: #7b2cbf;
+    --secondary-color: #7209b7;
+    --background-color: #fbf8ff;
+    --surface-color: #f7f1ff;
+    --card-color: #ffffff;
+    --text-primary: #1f1636;
+    --text-secondary: #4c3d6a;
+    --text-tertiary: #7a6a98;
+    --border-color: #e7dbff;
+    --bg-accent-1: rgba(114,9,183,0.08);
+    --bg-accent-2: rgba(58,12,163,0.08);
+}
